@@ -106,8 +106,8 @@ Computer Systems Engineering with specialization in Cybersecurity
 ```bibtex
 @phdthesis{aegislattice2025,
   title={AEGIS-Lattice: A Novel Hybrid Post-Quantum Cryptographic Algorithm},
-  author={[Author Name]},
+  author={Carlos Daniel Ochoa Molina},
   year={2025},
-  school={[University Name]}
+  school={Universidad Privada Boliviana}
 }
 ```
